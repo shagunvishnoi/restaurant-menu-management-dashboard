@@ -207,21 +207,6 @@ React Dashboard Receives Latest Data
 UI Updates Without Refresh
 ```
 
----
-
-## Dashboard Screenshot
-
-Add your dashboard screenshot inside an `images` folder:
-
-```text
-images/dashboard.png
-```
-
-Then uncomment and use this line:
-
-```md
-<!-- ![Dashboard Screenshot](images/dashboard.png) -->
-```
 
 ---
 
@@ -243,5 +228,3 @@ Then uncomment and use this line:
 B.Tech Student  
 Artificial Intelligence and Full Stack Development
 
-GitHub: `https://github.com/YOUR_USERNAME`  
-LinkedIn: `https://linkedin.com/in/YOUR_PROFILE`
